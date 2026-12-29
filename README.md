@@ -34,5 +34,5 @@ Building open, reproducible workflows in:
 
 - **ORCID:** [0009-0001-1922-7892](https://orcid.org/0009-0001-1922-7892)
 - **LinkedIn:** [Esteban De la Guarda Gómez](https://www.linkedin.com/in/esteban-de-la-guarda-gomez-7ba99b38b/)
-- **Kaggle:** [estebandelaguarda](https://www.kaggle.com/estebandelaguarda)
+- **Kaggle:** [Esteban De la Guarda (esteban2123)](https://www.kaggle.com/esteban2123)
 - **Email:** `edel@correo.uss.cl`
